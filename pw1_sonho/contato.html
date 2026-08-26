@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+	<head>
+		<title>Contato</title>
+		<meta charset="utf-8">
+		<link rel="icon"  type="image/jpg" href="img/lua.jpg">
+		<link rel="stylesheet" type="text/css" href="meustyle.css">
+		<script language="javascript" type="text/javascript">
+		function validar(){
+		var avaliaçao = form1.avaliaçao.value;
+		
+		if(avaliaçao == "") {
+			  alert('Por favor, preencha o campo Avaliação!!!!');
+			  form1.avaliaçao.focus();
+			  return false;
+			  }
+			 return true;
+				}
+				
+		function processarform(){
+				if(validar()) {
+				 alert('Dados enviados com sucesso!');
+				 form1.reset();
+			  }
+		</script>
+	</head>
+	<body>
+		<h2>
+		  O Meu 
+		  <span>O Meu</span>
+		  <span>O Meu</span>
+		  <span><a href="sonho.html">Sonho</a></span>
+		</h2>
+		<h3>
+		  O Meu 
+		  <span>O Meu</span>
+		  <span>O Meu</span>
+		  <span><a href="presente.html">Hoje</a></span>
+		</h3>
+		<h4>
+		  O Meu 
+		  <span>O Meu</span>
+		  <span>O Meu</span>
+		  <span><a href="futuro.html">Futuro</a></span>
+		</h4>
+		<h1>
+		  Contato 
+		  <span>Contato</span>
+		  <span>Contato</span>
+		  <span><a href="contato.html">Contato</a></span>
+		</h1>
+		<h6>
+		  Home 
+		  <span>Home</span>
+		  <span>Home</span>
+		  <span><a href="index.html">Home</a></span>
+		</h6>
+
+		<!-- //https://www.youtube.com/watch?v=4Dba1FJ-A0A&list=WL&index=132&t= -->
+		
+		<div class="stars"></div>
+		<div class="shooting-star"></div>
+		<div class="shooting-star"></div>
+		<div class="shooting-star"></div>
+		<div class="shooting-star"></div>
+		<div class="shooting-star"></div>
+		<br><br><br><br><br><br><br><br><hr>
+		<br><br><br>
+		
+		<form name="form1" action="" method="post" onsubmit="return processarform()">
+		<p>Nome: Erick V. Estevo<br>E-Mail: erick.estevo@aluno.cps.sp.gov.br<br>
+		Sua Avaliação:<select name="avaliaçao">
+			<option value=""></option>
+			<option>0</option> 
+			<option>1</option>
+			<option>2</option>
+			<option>3</option>
+			<option>4</option>
+			<option>5</option>
+			</select><br>
+			Comentários:<br><textarea cols="40"  rows="20" placeholder="Deixe aqui seu comentário..."></textarea><br>
+			<input type="submit" value="ENVIAR" onclick="return validar()">
+		</form>
+		<br><br><br><br><br><br><br><br><br><br><br><hr><br>
+		<h5 align="center">Erick Vicentin Estevo 2026 - &copyTodos os direitos reservados<br>Trabalho acadêmico sem fins lucrativos.</h5>
+	</body>
+</html>
